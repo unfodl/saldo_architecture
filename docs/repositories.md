@@ -9,7 +9,8 @@ Verified on November 9, 2026 using public GitHub access and the checked-out arch
 | [unfodl/saldo_architecture](https://github.com/unfodl/saldo_architecture) | Public; fetched successfully | Public architecture, security, reconciliation, roadmap, and acceptance evidence |
 | [unfodl/saldo_web](https://github.com/unfodl/saldo_web) | Public | Repository map for all Saldo repositories. The historical web prototype, explicitly excluded from funded scope and metrics, is archived at tag [`web-prototype-2026-08`](https://github.com/unfodl/saldo_web/tree/web-prototype-2026-08) |
 | [unfodl/saldo](https://github.com/unfodl/saldo) | Access-restricted from anonymous/current credentials | Reported Java Core Backend for billers, banks, partners, and compliance |
-| [unfodl/saldowallet_android](https://github.com/unfodl/saldowallet_android) | Access-restricted from anonymous/current credentials | Reported native Android/Kotlin application |
+| [unfodl/saldo-android](https://github.com/unfodl/saldo-android) | Public | Native Android/Kotlin application: public release, including signer/recovery logic, custody unit tests, and MoneyGram Ramps cash-in (sandbox) |
+| [unfodl/saldowallet_android](https://github.com/unfodl/saldowallet_android) | Access-restricted from anonymous/current credentials | Private development history of the Android application |
 | [unfodl/saldo-stellar](https://github.com/unfodl/saldo-stellar) | Access-restricted from anonymous/current credentials | Reported TypeScript Stellar settlement service |
 | [unfodl/saldo-stellar-ios](https://github.com/unfodl/saldo-stellar-ios) | Access-restricted from anonymous/current credentials | Reported native iOS/Swift application |
 
